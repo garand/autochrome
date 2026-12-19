@@ -33,6 +33,7 @@ function RootDocument({ children }: { children: React.ReactNode }) {
     <html lang="en">
       <head>
         <HeadContent />
+        <script defer src="https://tallystats.com/t.js" data-site="nun6w2qpux6t" />
       </head>
       <body>
         {children}
